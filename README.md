@@ -1,16 +1,28 @@
-## Hi there 👋
+<img src="banner.svg" width="100%" alt="Omar Hawash, Ri: apps built around music. A car drives a road coloured song by song.">
 
-<!--
-**OmarHawash-Ri/OmarHawash-Ri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<a href="https://www.instagram.com/omar.hawash"><img src="instagram.svg" height="40" alt="Instagram @omar.hawash"></a>
+<a href="https://www.instagram.com/me.omar.hawash"><img src="instagram-me.svg" height="40" alt="Instagram @me.omar.hawash"></a>
+<a href="https://www.tiktok.com/@me.omar.hawash"><img src="tiktok.svg" height="40" alt="TikTok"></a>
+<a href="https://www.youtube.com/@omarhawash"><img src="youtube.svg" height="40" alt="YouTube"></a>
+<a href="https://www.snapchat.com/@omarhk1"><img src="snapchat.svg" height="40" alt="Snapchat"></a>
+</p>
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://omarhawash-ri.github.io/Ri-Maps/"><img src="https://omarhawash-ri.github.io/Ri-Maps/media/share.jpg" width="100%" alt="Ri Maps showing Berlin to Paris as 185 songs"></a>
+<h3><a href="https://github.com/OmarHawash-Ri/Ri-Maps">Ri Maps</a></h3>
+<p>Every trip, counted in songs. Paste a playlist and the road takes its colours.</p>
+<p><a href="https://omarhawash-ri.github.io/Ri-Maps/"><b>Website</b></a> · <a href="https://github.com/OmarHawash-Ri/Ri-Maps/releases/latest"><b>Download</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/OmarHawash-Ri/RI-Music"><img src="https://raw.githubusercontent.com/OmarHawash-Ri/RI-Music/HEAD/docs/images/home.webp" width="100%" alt="Ri Music home screen"></a>
+<h3><a href="https://github.com/OmarHawash-Ri/RI-Music">Ri Music</a></h3>
+<p>A light, glassy music player for Linux and Windows: songs, videos, synced lyrics, radio and mods.</p>
+<p><a href="https://github.com/OmarHawash-Ri/RI-Music/releases/latest"><b>Download</b></a></p>
+</td>
+</tr>
+</table>
