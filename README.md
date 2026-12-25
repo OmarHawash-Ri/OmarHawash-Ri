@@ -13,10 +13,10 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://omarhawash-ri.github.io/Ri-Maps/"><img src="https://omarhawash-ri.github.io/Ri-Maps/media/share.jpg" width="100%" alt="Ri Maps showing Berlin to Paris as 185 songs"></a>
+<a href="https://rimaps.app/"><img src="https://rimaps.app/media/share.jpg" width="100%" alt="Ri Maps showing Berlin to Paris as 185 songs"></a>
 <h3><a href="https://github.com/OmarHawash-Ri/Ri-Maps">Ri Maps</a></h3>
 <p>Every trip, counted in songs. Paste a playlist and the road takes its colours.</p>
-<p><a href="https://omarhawash-ri.github.io/Ri-Maps/"><b>Website</b></a> · <a href="https://github.com/OmarHawash-Ri/Ri-Maps/releases/latest"><b>Download</b></a></p>
+<p><a href="https://rimaps.app/"><b>Website</b></a> · <a href="https://github.com/OmarHawash-Ri/Ri-Maps/releases/latest"><b>Download</b></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/OmarHawash-Ri/RI-Music"><img src="https://raw.githubusercontent.com/OmarHawash-Ri/RI-Music/HEAD/docs/images/home.webp" width="100%" alt="Ri Music home screen"></a>
