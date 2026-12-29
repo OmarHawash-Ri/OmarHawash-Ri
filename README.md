@@ -8,6 +8,10 @@
 <a href="https://www.snapchat.com/@omarhk1"><img src="snapchat.svg" height="40" alt="Snapchat"></a>
 </p>
 
+<p align="center">
+<a href="https://www.paypal.com/ncp/payment/BR8EPXA9AKQYU"><img src="https://raw.githubusercontent.com/RI-Music/Ri-Music/main/docs/images/donate.svg" height="44" alt="Donate with PayPal"></a>
+</p>
+
 ## What I'm building
 
 <table>
