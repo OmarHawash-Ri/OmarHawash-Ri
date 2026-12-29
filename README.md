@@ -33,7 +33,7 @@
 <tr>
 <td width="50%" valign="top">
 <img src="cards/files.webp" width="100%" alt="Ri Files file manager with a glass theme">
-<h3><img src="icons/files.png" width="36" height="36" align="absmiddle" alt=""> Ri Files</h3>
+<h3><img src="icons/files-tile.png" width="36" height="36" align="absmiddle" alt=""> Ri Files</h3>
 <p>A fast, lightweight, native file manager written in Rust. No web engine, never freezes.</p>
 <p><sub>Coming soon</sub></p>
 </td>
