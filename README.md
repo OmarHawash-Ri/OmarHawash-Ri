@@ -18,24 +18,24 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/OmarHawash-Ri/Ri-Maps"><img src="cards/maps.webp" width="100%" alt="Ri Maps showing Berlin to Paris as 185 songs"></a>
-<h3><img src="icons/maps.png" width="36" height="36" align="absmiddle" alt=""> <a href="https://github.com/OmarHawash-Ri/Ri-Maps">Ri Maps</a></h3>
+<a href="https://github.com/Ri-Maps/Ri-Maps"><img src="cards/maps.webp" width="100%" alt="Ri Maps showing Berlin to Paris as 185 songs"></a>
+<h3><img src="icons/maps.png" width="36" height="36" align="absmiddle" alt=""> <a href="https://github.com/Ri-Maps/Ri-Maps">Ri Maps</a></h3>
 <p>Every trip, counted in songs. Paste a playlist and the road takes its colours.</p>
-<p><a href="https://rimaps.app/"><b>Website</b></a> · <a href="https://github.com/OmarHawash-Ri/Ri-Maps/releases/latest"><b>Download</b></a></p>
+<p><a href="https://rimaps.app/"><b>Website</b></a> · <a href="https://github.com/Ri-Maps/Ri-Maps"><b>Code</b></a> · <a href="https://github.com/Ri-Maps/Ri-Maps/releases/latest"><b>Download</b></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ri-music.github.io/Ri-Music/"><img src="cards/music.webp" width="100%" alt="Ri Music home screen"></a>
-<h3><img src="icons/music.png" width="36" height="36" align="absmiddle" alt=""> <a href="https://github.com/OmarHawash-Ri/RI-Music">Ri Music</a></h3>
+<h3><img src="icons/music.png" width="36" height="36" align="absmiddle" alt=""> <a href="https://github.com/RI-Music/Ri-Music">Ri Music</a></h3>
 <p>A light, glassy music player for Linux and Windows: songs, videos, synced lyrics, radio and mods.</p>
-<p><a href="https://ri-music.github.io/Ri-Music/"><b>Website</b></a> · <a href="https://github.com/OmarHawash-Ri/RI-Music/releases/latest"><b>Download</b></a></p>
+<p><a href="https://ri-music.github.io/Ri-Music/"><b>Website</b></a> · <a href="https://github.com/RI-Music/Ri-Music"><b>Code</b></a> · <a href="https://github.com/RI-Music/Ri-Music/releases/latest"><b>Download</b></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="cards/files.webp" width="100%" alt="Ri Files file manager with a glass theme">
-<h3><img src="icons/files-clear.png" width="46" height="36" align="absmiddle" alt=""> Ri Files</h3>
+<a href="https://omarhawash-ri.github.io/Ri-files/"><img src="cards/files.webp" width="100%" alt="Ri Files file manager with a glass theme"></a>
+<h3><img src="icons/files-outline.png" width="45" height="36" align="absmiddle" alt=""> <a href="https://github.com/OmarHawash-Ri/Ri-files">Ri Files</a></h3>
 <p>A fast, lightweight, native file manager written in Rust. No web engine, never freezes.</p>
-<p><sub>Coming soon</sub></p>
+<p><a href="https://omarhawash-ri.github.io/Ri-files/"><b>Website</b></a> · <a href="https://github.com/OmarHawash-Ri/Ri-files"><b>Code</b></a> · <a href="https://github.com/OmarHawash-Ri/Ri-files/releases/latest"><b>Download</b></a></p>
 </td>
 <td width="50%" valign="top">
 <img src="cards/next.svg" width="100%" alt="Space for the next project">
