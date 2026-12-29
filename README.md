@@ -26,7 +26,7 @@
 <td width="50%" valign="top">
 <a href="https://ri-music.github.io/Ri-Music/"><img src="cards/music.webp" width="100%" alt="Ri Music home screen"></a>
 <h3><img src="icons/music.png" width="36" height="36" align="absmiddle" alt=""> <a href="https://github.com/RI-Music/Ri-Music">Ri Music</a></h3>
-<p>A light, glassy music player for Linux and Windows: songs, videos, synced lyrics, radio and mods.</p>
+<p>A light, glassy music player for Linux, Windows and Mac (test version): songs, videos, synced lyrics, radio and mods.</p>
 <p><a href="https://ri-music.github.io/Ri-Music/"><b>Website</b></a> · <a href="https://github.com/RI-Music/Ri-Music"><b>Code</b></a> · <a href="https://github.com/RI-Music/Ri-Music/releases/latest"><b>Download</b></a></p>
 </td>
 </tr>
