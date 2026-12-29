@@ -19,13 +19,13 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/OmarHawash-Ri/Ri-Maps"><img src="cards/maps.webp" width="100%" alt="Ri Maps showing Berlin to Paris as 185 songs"></a>
-<h3><img src="icons/maps.png" width="28" height="28" align="top" alt=""> <a href="https://github.com/OmarHawash-Ri/Ri-Maps">Ri Maps</a></h3>
+<h3><img src="icons/maps.png" width="36" height="36" align="absmiddle" alt=""> <a href="https://github.com/OmarHawash-Ri/Ri-Maps">Ri Maps</a></h3>
 <p>Every trip, counted in songs. Paste a playlist and the road takes its colours.</p>
 <p><a href="https://rimaps.app/"><b>Website</b></a> · <a href="https://github.com/OmarHawash-Ri/Ri-Maps/releases/latest"><b>Download</b></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://ri-music.github.io/Ri-Music/"><img src="cards/music.webp" width="100%" alt="Ri Music home screen"></a>
-<h3><img src="icons/music.png" width="28" height="28" align="top" alt=""> <a href="https://github.com/OmarHawash-Ri/RI-Music">Ri Music</a></h3>
+<h3><img src="icons/music.png" width="36" height="36" align="absmiddle" alt=""> <a href="https://github.com/OmarHawash-Ri/RI-Music">Ri Music</a></h3>
 <p>A light, glassy music player for Linux and Windows: songs, videos, synced lyrics, radio and mods.</p>
 <p><a href="https://ri-music.github.io/Ri-Music/"><b>Website</b></a> · <a href="https://github.com/OmarHawash-Ri/RI-Music/releases/latest"><b>Download</b></a></p>
 </td>
@@ -33,13 +33,13 @@
 <tr>
 <td width="50%" valign="top">
 <img src="cards/files.webp" width="100%" alt="Ri Files file manager with a glass theme">
-<h3><img src="icons/files.png" width="28" height="28" align="top" alt=""> Ri Files</h3>
+<h3><img src="icons/files.png" width="36" height="36" align="absmiddle" alt=""> Ri Files</h3>
 <p>A fast, lightweight, native file manager written in Rust. No web engine, never freezes.</p>
 <p><sub>Coming soon</sub></p>
 </td>
 <td width="50%" valign="top">
 <img src="cards/next.svg" width="100%" alt="Space for the next project">
-<h3><img src="icons/next.svg" width="28" height="28" align="top" alt=""> Next project</h3>
+<h3><img src="icons/next.svg" width="36" height="36" align="absmiddle" alt=""> Next project</h3>
 <p>Another Ri app is in the works.</p>
 <p><sub>Stay tuned</sub></p>
 </td>
