@@ -3,6 +3,7 @@
 <p align="center">
 <a href="https://www.instagram.com/omar.hawash"><img src="instagram.svg" height="40" alt="Instagram @omar.hawash"></a>
 <a href="https://www.instagram.com/me.omar.hawash"><img src="instagram-me.svg" height="40" alt="Instagram @me.omar.hawash"></a>
+<a href="https://www.instagram.com/ri.projects"><img src="https://raw.githubusercontent.com/RI-Music/Ri-Music/main/docs/images/instagram-ri-projects.svg" height="40" alt="Instagram @ri.projects"></a>
 <a href="https://www.tiktok.com/@me.omar.hawash"><img src="tiktok.svg" height="40" alt="TikTok"></a>
 <a href="https://www.youtube.com/@omarhawash"><img src="youtube.svg" height="40" alt="YouTube"></a>
 <a href="https://www.snapchat.com/@omarhk1"><img src="snapchat.svg" height="40" alt="Snapchat"></a>
